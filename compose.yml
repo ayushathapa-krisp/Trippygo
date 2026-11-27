@@ -1,0 +1,37 @@
+services:
+
+  backend:
+    build:
+      context: ./TrippyGoBackend
+      dockerfile: Dockerfile
+    container_name: trippygo-backend
+    restart: unless-stopped
+    ports:
+      - "5001:5001"
+    env_file:
+      - ./TrippyGoBackend/.env
+    depends_on:
+      - mongo
+
+  frontend:
+    build:
+      context: ./TrippyGo
+      dockerfile: Dockerfile
+    container_name: trippygo-frontend
+    restart: unless-stopped
+    ports:
+      - "8084:80"
+    depends_on:
+      - backend
+
+  mongo:
+    image: mongo:8
+    container_name: trippygo-mongo
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:
+    external: true
+    name: trippygo-mongo-data
