@@ -1,4 +1,4 @@
-apiVersion: apps/v1
+kapiVersion: apps/v1
 kind: Deployment
 metadata:
   name: trippygo-backend
@@ -12,10 +12,12 @@ spec:
       labels:
         app: trippygo-backend
     spec:
+      imagePullSecrets:
+        - name: ghcr-secret
       containers:
         - name: backend
           image: ghcr.io/ayushathapa-krisp/my-app:latest
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
           ports:
             - containerPort: 5001
           envFrom:
@@ -24,3 +26,4 @@ spec:
           env:
             - name: MONGO_URI
               value: "mongodb://mongodb:27017/trippygo"
+
