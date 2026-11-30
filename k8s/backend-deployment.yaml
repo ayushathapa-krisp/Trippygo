@@ -16,7 +16,7 @@ spec:
         - name: ghcr-secret
       containers:
         - name: backend
-          image: ghcr.io/ayushathapa-krisp/my-app:latest
+          image: ghcr.io/ayushathapa-krisp/my-app:fcebee0ede72ec79635fb9d5ddf4680997c2ac1b
           imagePullPolicy: Always
           ports:
             - containerPort: 5001
