@@ -49,7 +49,7 @@ function AIGuide() {
           </h1>
 
           <p className="max-w-2xl mb-8">
-            Ask anything about trekking, culture,
+            Ask anything about trekking, culture,heritage
             destinations and travel planning.
           </p>
 
