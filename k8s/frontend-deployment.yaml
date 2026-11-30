@@ -16,7 +16,7 @@ spec:
         - name: ghcr-secret
       containers:
         - name: frontend
-          image: ghcr.io/ayushathapa-krisp/trippygo-frontend:f69e6a9b1b42d9b10ada8c2c42616be2730adc9e
+          image: ghcr.io/ayushathapa-krisp/trippygo-frontend:74e8a8a1094fef58eb172ee363f8d6a8df35a479
           imagePullPolicy: Always
           ports:
             - containerPort: 80
