@@ -12,6 +12,8 @@ spec:
       labels:
         app: trippygo-frontend
     spec:
+      imagePullSecrets:
+        - name: ghcr-secret
       containers:
         - name: frontend
           image: ghcr.io/ayushathapa-krisp/trippygo-frontend:latest
