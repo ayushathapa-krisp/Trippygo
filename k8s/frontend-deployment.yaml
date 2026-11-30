@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: trippy-go_frontend:latest
-          imagePullPolicy: IfNotPresent
+          image: docker.io/ayusha1009/trippygo-frontend:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
