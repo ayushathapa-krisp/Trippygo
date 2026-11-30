@@ -4,7 +4,7 @@ import Footer from "../components/Footer";
 function Adventure() {
   const expeditions = [
     {
-      title: "Annapurna Circuit",
+      title: "Annapurna ",
       duration: "14 Days",
       price: "$1,450",
       image:
