@@ -12,6 +12,10 @@ services:
       - ./TrippyGoBackend/.env
     depends_on:
       - mongo
+    networks:
+      default:
+        aliases:
+          - trippygo-backend-service
 
   frontend:
     build:
